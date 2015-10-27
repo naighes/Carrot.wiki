@@ -1,1 +1,1 @@
-Welcome to the Carrot wiki!
+Carrot is a .NET lightweight library that provides a couple of facilities over RabbitMQ.
